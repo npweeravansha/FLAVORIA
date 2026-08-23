@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Flavoria — Discover Delicious Recipes</title>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+
+<body>
+
+    <!-- ========================================
+         HEADER
+    ========================================= -->
+
+    <header class="header">
+
+        <div class="header-inner">
+
+            <a href="#" class="logo">
+                FLAVO<span>RIA</span>
+            </a>
+
+
+            <nav class="nav">
+
+                <a href="#home" class="active">
+                    Home
+                </a>
+
+                <a href="#recipes">
+                    Recipes
+                </a>
+
+                <a href="#categories">
+                    Categories
+                </a>
+
+                <a href="#about">
+                    About
+                </a>
+
+            </nav>
+
+
+            <div class="header-actions">
+
+                <button
+                    class="icon-btn search-btn"
+                    aria-label="Search"
+                >
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+
+                <button
+                    class="profile-btn"
+                    aria-label="Profile"
+                >
+                    <i class="fa-regular fa-user"></i>
+                </button>
+
+
+                <button
+                    class="menu-btn"
+                    aria-label="Menu"
+                >
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ========================================
+         MOBILE MENU
+    ========================================= -->
+
+    <div class="mobile-menu">
+
+        <button class="mobile-close">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <a href="#home">Home</a>
+        <a href="#recipes">Recipes</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+
+    </div>
+
+
+    <!-- ========================================
+         SEARCH OVERLAY
+    ========================================= -->
+
+    <div class="search-overlay">
+
+        <button class="search-close">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="search-box">
+
+            <span>What are you craving?</span>
+
+            <div class="search-input-wrap">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search recipes..."
+                >
+
+            </div>
+
+            <p>
+                Try “pasta”, “chicken”, “dessert” or “breakfast”
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <main>
+
+
+        <!-- ========================================
+             HERO
+        ========================================= -->
+
+        <section
+            class="hero"
+            id="home"
+        >
+
+            <div class="hero-content">
+
+                <div class="hero-copy">
+
+                    <span class="eyebrow">
+                        <span></span>
+                        COOK • CREATE • ENJOY
+                    </span>
+
+
+                    <h1>
+                        Adventure of
+                        <span>Delicacies.</span>
+                    </h1>
+
+
+                    <p>
+                        Discover delicious recipes, simple cooking
+                        ideas and inspiring dishes made for every
+                        kind of food lover.
+                    </p>
+
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="#recipes"
+                            class="btn btn-dark"
+                        >
+                            Explore Recipes
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+
+                        <button class="play-btn">
+
+                            <span>
+                                <i class="fa-solid fa-play"></i>
+                            </span>
+
+                            Watch our story
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="hero-meta">
+
+                        <div class="avatars">
+
+                            <div class="avatar">
+                                <img
+                                    src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80"
+                                    alt="Food lover"
+                                >
+                            </div>
+
+                            <div class="avatar">
+                                <img
+                                    src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80"
+                                    alt="Food lover"
+                                >
+                            </div>
+
+                            <div class="avatar">
+                                <img
+                                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80"
+                                    alt="Food lover"
+                                >
+                            </div>
+
+                        </div>
+
+
+                        <div>
+                            <strong>120K+</strong>
+                            <span>Happy food lovers</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-visual">
+
+                    <div class="hero-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1100&q=85"
+                            alt="Creamy pasta"
+                        >
+
+                    </div>
+
+
+                    <div class="floating-rating">
+
+                        <div class="rating-icon">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <div>
+                            <strong>4.9/5</strong>
+
+                            <span>
+                                from 2,500+ reviews
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="floating-recipe">
+
+                        <div class="mini-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=200&q=80"
+                                alt="Rice dish"
+                            >
+
+                        </div>
+
+                        <div>
+                            <small>Chef's pick</small>
+
+                            <strong>
+                                Garlic Butter Rice
+                            </strong>
+
+                            <span>
+                                <i class="fa-regular fa-clock"></i>
+                                25 min
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="orange-circle"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             QUICK FEATURES
+        ========================================= -->
+
+        <section class="features">
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+
+                <div>
+                    <h3>Easy Recipes</h3>
+                    <p>
+                        Simple steps anyone can follow.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+
+                <div>
+                    <h3>Quick to Cook</h3>
+                    <p>
+                        Delicious meals without the wait.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-carrot"></i>
+                </div>
+
+                <div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>
+                        Recipes made with real ingredients.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+
+                <div>
+                    <h3>Made With Love</h3>
+                    <p>
+                        Food that brings people together.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             CATEGORIES
+        ========================================= -->
+
+        <section
+            class="categories section"
+            id="categories"
+        >
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        EXPLORE
+                    </span>
+
+                    <h2>
+                        What are you
+                        <span>craving?</span>
+                    </h2>
+
+                </div>
+
+
+                <a
+                    href="#recipes"
+                    class="text-link"
+                >
+                    View all categories
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="category-grid">
+
+                <article class="category-card category-large">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85"
+                        alt="Pizza"
+                    >
+
+                    <div class="category-overlay"></div>
+
+                    <div class="category-content">
+
+                        <span>
+                            48 recipes
+                        </span>
+
+                        <h3>
+                            Pizza & Pasta
+                        </h3>
+
+                        <a href="#recipes">
+                            Explore
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="category-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=85"
+                        alt="Healthy food"
+                    >
+
+                    <div class="category-overlay"></div>
+
+                    <div class="category-content">
+
+                        <span>
+                            36 recipes
+                        </span>
+
+                        <h3>
+                            Healthy
+                        </h3>
+
+                        <a href="#recipes">
+                            Explore
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="category-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=85"
+                        alt="Desserts"
+                    >
+
+                    <div class="category-overlay"></div>
+
+                    <div class="category-content">
+
+                        <span>
+                            29 recipes
+                        </span>
+
+                        <h3>
+                            Desserts
+                        </h3>
+
+                        <a href="#recipes">
+                            Explore
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="category-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=700&q=85"
+                        alt="Breakfast"
+                    >
+
+                    <div class="category-overlay"></div>
+
+                    <div class="category-content">
+
+                        <span>
+                            41 recipes
+                        </span>
+
+                        <h3>
+                            Breakfast
+                        </h3>
+
+                        <a href="#recipes">
+                            Explore
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             FEATURED RECIPES
+        ========================================= -->
+
+        <section
+            class="recipes section"
+            id="recipes"
+        >
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        OUR FAVORITES
+                    </span>
+
+                    <h2>
+                        Delicious recipes
+                        <span>for you.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="recipe-filters">
+
+                    <button
+                        class="filter active"
+                        data-filter="all"
+                    >
+                        All
+                    </button>
+
+                    <button
+                        class="filter"
+                        data-filter="breakfast"
+                    >
+                        Breakfast
+                    </button>
+
+                    <button
+                        class="filter"
+                        data-filter="lunch"
+                    >
+                        Lunch
+                    </button>
+
+                    <button
+                        class="filter"
+                        data-filter="dinner"
+                    >
+                        Dinner
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="recipe-grid">
+
+
+                <article
+                    class="recipe-card"
+                    data-category="dinner"
+                >
+
+                    <div class="recipe-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=900&q=85"
+                            alt="Creamy pasta"
+                        >
+
+                        <button class="favorite">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <span class="recipe-tag">
+                            30 MIN
+                        </span>
+
+                    </div>
+
+
+                    <div class="recipe-body">
+
+                        <div class="recipe-rating">
+
+                            <span>
+                                ★★★★★
+                            </span>
+
+                            <small>
+                                4.9
+                            </small>
+
+                        </div>
+
+                        <h3>
+                            Creamy Garlic Parmesan Pasta
+                        </h3>
+
+                        <p>
+                            Rich, creamy and incredibly comforting.
+                        </p>
+
+
+                        <div class="recipe-footer">
+
+                            <span>
+                                <i class="fa-regular fa-clock"></i>
+                                30 min
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-fire"></i>
+                                420 kcal
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="recipe-card"
+                    data-category="lunch"
+                >
+
+                    <div class="recipe-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85"
+                            alt="Healthy bowl"
+                        >
+
+                        <button class="favorite">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <span class="recipe-tag">
+                            20 MIN
+                        </span>
+
+                    </div>
+
+
+                    <div class="recipe-body">
+
+                        <div class="recipe-rating">
+
+                            <span>
+                                ★★★★★
+                            </span>
+
+                            <small>
+                                4.8
+                            </small>
+
+                        </div>
+
+                        <h3>
+                            Fresh Green Buddha Bowl
+                        </h3>
+
+                        <p>
+                            Fresh vegetables with creamy dressing.
+                        </p>
+
+
+                        <div class="recipe-footer">
+
+                            <span>
+                                <i class="fa-regular fa-clock"></i>
+                                20 min
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-fire"></i>
+                                280 kcal
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="recipe-card"
+                    data-category="breakfast"
+                >
+
+                    <div class="recipe-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=900&q=85"
+                            alt="Avocado toast"
+                        >
+
+                        <button class="favorite">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <span class="recipe-tag">
+                            10 MIN
+                        </span>
+
+                    </div>
+
+
+                    <div class="recipe-body">
+
+                        <div class="recipe-rating">
+
+                            <span>
+                                ★★★★★
+                            </span>
+
+                            <small>
+                                4.9
+                            </small>
+
+                        </div>
+
+                        <h3>
+                            Avocado Egg Toast
+                        </h3>
+
+                        <p>
+                            A quick and delicious morning favorite.
+                        </p>
+
+
+                        <div class="recipe-footer">
+
+                            <span>
+                                <i class="fa-regular fa-clock"></i>
+                                10 min
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-fire"></i>
+                                310 kcal
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="recipe-card"
+                    data-category="dinner"
+                >
+
+                    <div class="recipe-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=900&q=85"
+                            alt="Rice bowl"
+                        >
+
+                        <button class="favorite">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <span class="recipe-tag">
+                            25 MIN
+                        </span>
+
+                    </div>
+
+
+                    <div class="recipe-body">
+
+                        <div class="recipe-rating">
+
+                            <span>
+                                ★★★★★
+                            </span>
+
+                            <small>
+                                4.7
+                            </small>
+
+                        </div>
+
+                        <h3>
+                            Garlic Butter Chicken Rice
+                        </h3>
+
+                        <p>
+                            Fragrant rice with tender juicy chicken.
+                        </p>
+
+
+                        <div class="recipe-footer">
+
+                            <span>
+                                <i class="fa-regular fa-clock"></i>
+                                25 min
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-fire"></i>
+                                450 kcal
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="recipe-card"
+                    data-category="lunch"
+                >
+
+                    <div class="recipe-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85"
+                            alt="Vegetable bowl"
+                        >
+
+                        <button class="favorite">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <span class="recipe-tag">
+                            15 MIN
+                        </span>
+
+                    </div>
+
+
+                    <div class="recipe-body">
+
+                        <div class="recipe-rating">
+
+                            <span>
+                                ★★★★★
+                            </span>
+
+                            <small>
+                                4.8
+                            </small>
+
+                        </div>
+
+                        <h3>
+                            Mediterranean Veggie Bowl
+                        </h3>
+
+                        <p>
+                            Colorful, fresh and full of flavor.
+                        </p>
+
+
+                        <div class="recipe-footer">
+
+                            <span>
+                                <i class="fa-regular fa-clock"></i>
+                                15 min
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-fire"></i>
+                                260 kcal
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="recipe-card"
+                    data-category="breakfast"
+                >
+
+                    <div class="recipe-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=900&q=85"
+                            alt="Pancakes"
+                        >
+
+                        <button class="favorite">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <span class="recipe-tag">
+                            15 MIN
+                        </span>
+
+                    </div>
+
+
+                    <div class="recipe-body">
+
+                        <div class="recipe-rating">
+
+                            <span>
+                                ★★★★★
+                            </span>
+
+                            <small>
+                                4.9
+                            </small>
+
+                        </div>
+
+                        <h3>
+                            Fluffy Berry Pancakes
+                        </h3>
+
+                        <p>
+                            Soft pancakes topped with fresh berries.
+                        </p>
+
+
+                        <div class="recipe-footer">
+
+                            <span>
+                                <i class="fa-regular fa-clock"></i>
+                                15 min
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-fire"></i>
+                                330 kcal
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="center-btn">
+
+                <button class="btn btn-outline">
+                    Discover More Recipes
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             CHEF SECTION
+        ========================================= -->
+
+        <section
+            class="chef-section"
+            id="about"
+        >
+
+            <div class="chef-inner">
+
+
+                <div class="chef-images">
+
+                    <div class="chef-main-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=85"
+                            alt="Chef cooking"
+                        >
+
+                    </div>
+
+
+                    <div class="chef-small-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=85"
+                            alt="Cooking ingredients"
+                        >
+
+                    </div>
+
+
+                    <div class="experience-badge">
+
+                        <strong>
+                            12
+                        </strong>
+
+                        <span>
+                            Years of<br>
+                            passion
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="chef-content">
+
+                    <span class="eyebrow">
+                        COOK WITH CONFIDENCE
+                    </span>
+
+
+                    <h2>
+                        Become a true
+                        <span>chef</span>
+                        with our recipes.
+                    </h2>
+
+
+                    <p>
+                        Great food doesn't need to be complicated.
+                        Our recipes are carefully created to make
+                        cooking easier, more enjoyable and much
+                        more delicious.
+                    </p>
+
+
+                    <div class="chef-points">
+
+                        <div>
+
+                            <span>
+                                01
+                            </span>
+
+                            <div>
+                                <h3>
+                                    Step-by-step recipes
+                                </h3>
+
+                                <p>
+                                    Clear instructions that are easy
+                                    to follow.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                02
+                            </span>
+
+                            <div>
+                                <h3>
+                                    Chef-approved tips
+                                </h3>
+
+                                <p>
+                                    Little tricks that make a big
+                                    difference.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                03
+                            </span>
+
+                            <div>
+                                <h3>
+                                    Ingredients that work
+                                </h3>
+
+                                <p>
+                                    No confusing ingredients or
+                                    unnecessary steps.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <a
+                        href="#recipes"
+                        class="btn btn-dark"
+                    >
+                        Start Cooking
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             POPULAR RECIPE
+        ========================================= -->
+
+        <section class="popular section">
+
+            <div class="popular-card">
+
+                <div class="popular-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85"
+                        alt="Healthy recipe"
+                    >
+
+                </div>
+
+
+                <div class="popular-content">
+
+                    <span class="eyebrow">
+                        RECIPE OF THE WEEK
+                    </span>
+
+
+                    <h2>
+                        Creamy
+                        <span>Green Goddess</span>
+                        Bowl
+                    </h2>
+
+
+                    <p>
+                        A colorful bowl packed with fresh greens,
+                        creamy avocado, roasted vegetables and
+                        a delicious homemade dressing.
+                    </p>
+
+
+                    <div class="popular-info">
+
+                        <div>
+                            <i class="fa-regular fa-clock"></i>
+
+                            <span>
+                                <strong>25 min</strong>
+                                Total time
+                            </span>
+                        </div>
+
+
+                        <div>
+                            <i class="fa-solid fa-user-group"></i>
+
+                            <span>
+                                <strong>2 servings</strong>
+                                Perfect for
+                            </span>
+                        </div>
+
+
+                        <div>
+                            <i class="fa-solid fa-fire"></i>
+
+                            <span>
+                                <strong>320 kcal</strong>
+                                Per serving
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <button class="btn btn-dark recipe-open">
+                        View Recipe
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             NEWSLETTER
+        ========================================= -->
+
+        <section class="newsletter section">
+
+            <div class="newsletter-inner">
+
+                <div class="newsletter-copy">
+
+                    <span class="eyebrow">
+                        JOIN OUR TABLE
+                    </span>
+
+                    <h2>
+                        Get delicious ideas
+                        <span>in your inbox.</span>
+                    </h2>
+
+                    <p>
+                        Weekly recipes, cooking inspiration and
+                        chef tips. No spam. Just good food.
+                    </p>
+
+                </div>
+
+
+                <form class="newsletter-form">
+
+                    <input
+                        type="email"
+                        placeholder="Your email address"
+                        required
+                    >
+
+                    <button type="submit">
+                        Subscribe
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+
+                <a href="#" class="logo">
+                    FLAVO<span>RIA</span>
+                </a>
+
+                <p>
+                    Making everyday cooking feel special,
+                    one delicious recipe at a time.
+                </p>
+
+
+                <div class="socials">
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-pinterest-p"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Explore
+                </h3>
+
+                <a href="#recipes">All Recipes</a>
+                <a href="#categories">Categories</a>
+                <a href="#">Popular Recipes</a>
+                <a href="#">New Recipes</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Information
+                </h3>
+
+                <a href="#about">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Categories
+                </h3>
+
+                <a href="#">Breakfast</a>
+                <a href="#">Lunch</a>
+                <a href="#">Dinner</a>
+                <a href="#">Desserts</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 Flavoria. All rights reserved.
+            </span>
+
+            <span>
+                Made with <i class="fa-solid fa-heart"></i>
+                for food lovers.
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ========================================
+         RECIPE MODAL
+    ========================================= -->
+
+    <div class="recipe-modal">
+
+        <div class="modal-card">
+
+            <button class="modal-close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+
+            <div class="modal-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85"
+                    alt="Green Goddess Bowl"
+                >
+
+            </div>
+
+
+            <div class="modal-content">
+
+                <span class="eyebrow">
+                    RECIPE OF THE WEEK
+                </span>
+
+                <h2>
+                    Creamy Green Goddess Bowl
+                </h2>
+
+                <p>
+                    Fresh greens, creamy avocado, roasted vegetables
+                    and our signature homemade dressing.
+                </p>
+
+
+                <div class="ingredients">
+
+                    <h3>
+                        Ingredients
+                    </h3>
+
+                    <ul>
+
+                        <li>1 ripe avocado</li>
+                        <li>2 cups mixed greens</li>
+                        <li>1 cup roasted vegetables</li>
+                        <li>1/2 cup chickpeas</li>
+                        <li>2 tbsp creamy dressing</li>
+
+                    </ul>
+
+                </div>
+
+
+                <button class="btn btn-dark modal-done">
+                    Got it
+                    <i class="fa-solid fa-check"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
